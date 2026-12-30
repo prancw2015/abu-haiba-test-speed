@@ -1,0 +1,35 @@
+rules_version = '2';
+
+// Assumed Data Model:
+// Collection isp_measurements (ID: auto-generated) ->
+//   ispName: string (required, size <= 80)
+//   city: string (required, size <= 60)
+//   country: string (required, size <= 12)
+//   connectionType: string (required, size <= 20)
+//   timeBucket: string (required, size <= 20)
+//   downloadMbps: number (required, 0..10000)
+//   uploadMbps: number (required, 0..10000)
+//   idlePingMs: number (required, 0..5000)
+//   jitterMs: number (required, 0..5000)
+//   bufferbloatDeltaMs: number (required, 0..10000)
+//   timestamp: string (required, size <= 64)
+//   createdAtMs: number (required, > 0)
+//
+// Access Matrix:
+// Collection isp_measurements ->
+//   get/list/create/update/delete: NONE for mobile/web clients.
+//   All reads and writes execute server-side on the Cloud Run backend
+//   (backend/server.js via @google-cloud/firestore service account), which
+//   exposes only anonymized ISP aggregates at GET /api/isp-stats.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /isp_measurements/{measurementId} {
+      allow read, write: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

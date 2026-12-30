@@ -1,0 +1,83 @@
+{
+  "entities": {
+    "IspMeasurement": {
+      "title": "Anonymized ISP Speed Measurement",
+      "description": "Server-recorded speed test and bufferbloat telemetry aggregated per ISP and time bucket by Cloud Run.",
+      "type": "object",
+      "properties": {
+        "ispName": {
+          "type": "string",
+          "description": "Detected ISP or carrier name",
+          "maxLength": 80
+        },
+        "city": {
+          "type": "string",
+          "description": "City name or Unknown",
+          "maxLength": 60
+        },
+        "country": {
+          "type": "string",
+          "description": "Country code or name",
+          "maxLength": 12
+        },
+        "connectionType": {
+          "type": "string",
+          "description": "wifi, mobile, ethernet, or unknown",
+          "maxLength": 20
+        },
+        "timeBucket": {
+          "type": "string",
+          "description": "morning, afternoon, peakEvening, or lateNight",
+          "maxLength": 20
+        },
+        "downloadMbps": {
+          "type": "number",
+          "description": "Measured download throughput in Mbps (0-10000)"
+        },
+        "uploadMbps": {
+          "type": "number",
+          "description": "Measured upload throughput in Mbps (0-10000)"
+        },
+        "idlePingMs": {
+          "type": "number",
+          "description": "Idle RTT latency in milliseconds (0-5000)"
+        },
+        "jitterMs": {
+          "type": "number",
+          "description": "Latency jitter in milliseconds (0-5000)"
+        },
+        "bufferbloatDeltaMs": {
+          "type": "number",
+          "description": "Loaded minus idle latency delta in milliseconds (0-10000)"
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "ISO-8601 UTC timestamp string",
+          "maxLength": 64
+        },
+        "createdAtMs": {
+          "type": "integer",
+          "description": "Server epoch milliseconds for ordered queries"
+        }
+      },
+      "required": [
+        "ispName",
+        "connectionType",
+        "timeBucket",
+        "downloadMbps",
+        "uploadMbps",
+        "idlePingMs",
+        "jitterMs",
+        "bufferbloatDeltaMs",
+        "timestamp",
+        "createdAtMs"
+      ]
+    }
+  },
+  "firestore": {
+    "/isp_measurements/{measurementId}": {
+      "schema": "IspMeasurement",
+      "description": "Server-only collection managed exclusively by the Cloud Run backend service via @google-cloud/firestore."
+    }
+  }
+}

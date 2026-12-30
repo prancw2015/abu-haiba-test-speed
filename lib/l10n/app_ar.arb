@@ -1,0 +1,130 @@
+{
+  "@@locale": "ar",
+  "appTitle": "أبوهيبه لقياس السرعة",
+  "appFamilyTag": "من عائلة تطبيقات أبوهيبه",
+  "navSpeed": "القياس",
+  "navDiagnostics": "التشخيص",
+  "navRouter": "الراوتر",
+  "navAnalytics": "التحليلات",
+  "navSchedule": "الجدولة",
+  "modeStandard": "قياسي",
+  "modeEco": "توفير الباقة",
+  "modeGaming": "ألعاب",
+  "startTest": "ابدأ قياس السرعة",
+  "stopTest": "إيقاف القياس",
+  "testingPhaseIdlePing": "قياس زمن الاستجابة الأساسي...",
+  "testingPhaseDownload": "قياس سرعة التحميل الحقيقية...",
+  "testingPhaseUpload": "قياس سرعة الرفع...",
+  "testingPhaseBufferbloat": "تحليل ضغط الراوتر والتشخيص الذكي...",
+  "downloadLabel": "التحميل",
+  "uploadLabel": "الرفع",
+  "pingLabel": "البينج",
+  "jitterLabel": "التذبذب",
+  "lossLabel": "الفقد",
+  "loadedPingLabel": "بينج تحت الضغط",
+  "dataUsedLabel": "الاستهلاك",
+  "ecoCapBanner": "وضع التوفير: بحد أقصى {capMb} ميجابايت",
+  "@ecoCapBanner": {
+    "placeholders": {
+      "capMb": {
+        "type": "int"
+      }
+    }
+  },
+  "bufferbloatTitle": "كشف ضغط الراوتر (Bufferbloat)",
+  "bufferbloatIdle": "سكون",
+  "bufferbloatDownloadLoad": "أثناء التحميل",
+  "bufferbloatUploadLoad": "أثناء الرفع",
+  "experienceTitle": "تقييم التجربة الفعلية",
+  "gamingLabel": "الألعاب الأونلاين",
+  "videoCallsLabel": "مكالمات الفيديو",
+  "streamingLabel": "مشاهدة 4K / HD",
+  "streamsSupported": "يدعم حتى {count4k} بث 4K أو {countHd} بث 1080p معاً",
+  "@streamsSupported": {
+    "placeholders": {
+      "count4k": {"type": "int"},
+      "countHd": {"type": "int"}
+    }
+  },
+  "ratingExcellent": "ممتاز",
+  "ratingGood": "جيد",
+  "ratingFair": "متوسط",
+  "ratingPoor": "ضعيف",
+  "doctorTitle": "المُشخِّص الذكي للشبكة",
+  "shareReportBtn": "مشاركة تقرير الدعم الفني",
+  "stabilityMonitorTitle": "مراقب استقرار الخط والتقطيع (60 ثانية)",
+  "startMonitor": "بدء المراقبة (60 ث)",
+  "stopMonitor": "إيقاف المراقبة",
+  "dnsBenchmarkTitle": "فحص أسرع DNS",
+  "runDnsBenchmark": "اختبار الـ DNS",
+  "gamePingTitle": "بينج سيرفرات الألعاب والسحابة",
+  "runGamePing": "فحص السيرفرات",
+  "wifiAnalyzerTitle": "قراءات إشارة الواي فاي المباشرة",
+  "grantWifiPermission": "تفعيل صلاحية قراءة الواي فاي",
+  "lanScannerTitle": "الراوتر والأجهزة المتصلة",
+  "scanLanBtn": "فحص الأجهزة المتصلة",
+  "scanningLan": "جاري فحص الشبكة المحلية...",
+  "analyticsTitle": "السجل والمقارنات",
+  "timeOfDayTitle": "مقارنة أداء أوقات اليوم",
+  "ispComparisonTitle": "مقارنة مزودي الخدمة والشبكات",
+  "morningBucket": "الصباح (6ص – 12م)",
+  "afternoonBucket": "الظهر (12م – 6م)",
+  "peakBucket": "وقت الذروة (6م – 12ص)",
+  "nightBucket": "آخر الليل (12ص – 6ص)",
+  "historyListTitle": "سجل الاختبارات السابقة",
+  "noHistoryYet": "لا توجد اختبارات مسجلة بعد. ابدأ أول قياس لعرض التحليلات والمقارنات.",
+  "schedulerTitle": "جدول الاختبارات التلقائي",
+  "enableSchedule": "تفعيل الفحص التلقائي بالخلفية",
+  "intervalLabel": "تكرار الفحص",
+  "wifiOnlyLabel": "عبر Wi-Fi فقط (حماية باقة الموبايل)",
+  "ecoOnlyLabel": "استخدام وضع توفير الباقة للفحص التلقائي",
+  "quietHoursLabel": "ساعات الهدوء (1 ص – 7 ص)",
+  "runScheduledNow": "تنفيذ فحص مجدول الآن",
+  "settingsTitle": "إعدادات التطبيق",
+  "languageLabel": "اللغة",
+  "themeLabel": "المظهر",
+  "ecoCapSetting": "حد استهلاك وضع التوفير",
+  "serverNodeLabel": "سيرفر القياس",
+  "customServerUrlLabel": "رابط سيرفر مخصص",
+  "cloudSyncLabel": "مشاركة إحصائيات المزودين المجهولة",
+  "cloudBackendUrlLabel": "رابط الخادم السحابي",
+  "clearHistoryBtn": "مسح السجل بالكامل",
+  "appUpdateCardTitle": "تحديث التطبيق أونلاين",
+  "currentVersionLabel": "الإصدار الحالي: {version}",
+  "@currentVersionLabel": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "updateIdleHint": "فحص تلقائي وإشعارات كل 12 ساعة من GitHub",
+  "updateChecking": "جاري التحقق من وجود تحديث جديد...",
+  "updateUpToDate": "لديك أحدث إصدار متاح",
+  "updateAvailable": "يتوفر الإصدار {version} الآن!",
+  "@updateAvailable": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "updateReady": "تم تنزيل الإصدار {version} والتحقق منه — جاهز للتثبيت",
+  "@updateReady": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "checkUpdatesBtn": "التحقق من وجود تحديثات",
+  "checkingBtn": "جاري الفحص...",
+  "updateNowBtn": "تحديث الآن ({version})",
+  "@updateNowBtn": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "installNowBtn": "تثبيت الآن ({version})",
+  "@installNowBtn": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "cancelUpdateBtn": "إلغاء تنزيل التحديث",
+  "updateAutoFooter": "إشعارات التحديثات التلقائية مفعّلة كل 12 ساعة"
+}

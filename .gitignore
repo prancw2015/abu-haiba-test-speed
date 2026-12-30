@@ -1,0 +1,59 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Gradle & Android Studio
+.gradle/
+.idea/
+.kotlin/
+android/.gradle/
+android/local.properties
+**/build/
+*.iml
+*.ipr
+*.iws
+*.hprof
+
+# Signing keys & credentials (KEEP PRIVATE in Google Drive / GitHub Secrets ONLY!)
+signing/
+android/signing/
+*.jks
+*.keystore
+signing.properties
+SIGNING_INFO.txt
+google-services.json
+android/app/google-services.json
+firebase-applet-config.json
+.firebaserc
+backend/isp_stats_store.json
+backend/node_modules/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication & obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android Studio build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+.widget_preview/

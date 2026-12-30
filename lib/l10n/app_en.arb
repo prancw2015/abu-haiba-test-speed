@@ -1,0 +1,130 @@
+{
+  "@@locale": "en",
+  "appTitle": "Abu Haiba Test Speed",
+  "appFamilyTag": "Abu Haiba Apps Family",
+  "navSpeed": "Speed",
+  "navDiagnostics": "Diagnostics",
+  "navRouter": "Wi-Fi & LAN",
+  "navAnalytics": "Analytics",
+  "navSchedule": "Schedule",
+  "modeStandard": "Standard",
+  "modeEco": "Eco Saver",
+  "modeGaming": "Gaming",
+  "startTest": "Start Speed Test",
+  "stopTest": "Stop Test",
+  "testingPhaseIdlePing": "Measuring baseline latency...",
+  "testingPhaseDownload": "Measuring download throughput...",
+  "testingPhaseUpload": "Measuring upload throughput...",
+  "testingPhaseBufferbloat": "Analyzing bufferbloat & diagnosis...",
+  "downloadLabel": "Download",
+  "uploadLabel": "Upload",
+  "pingLabel": "Ping",
+  "jitterLabel": "Jitter",
+  "lossLabel": "Loss",
+  "loadedPingLabel": "Loaded Ping",
+  "dataUsedLabel": "Data Used",
+  "ecoCapBanner": "Eco Cap: {capMb} MB max",
+  "@ecoCapBanner": {
+    "placeholders": {
+      "capMb": {
+        "type": "int"
+      }
+    }
+  },
+  "bufferbloatTitle": "Bufferbloat Grade",
+  "bufferbloatIdle": "Idle",
+  "bufferbloatDownloadLoad": "During Download",
+  "bufferbloatUploadLoad": "During Upload",
+  "experienceTitle": "Real-World Experience",
+  "gamingLabel": "Online Gaming",
+  "videoCallsLabel": "Video Calls",
+  "streamingLabel": "4K / HD Streaming",
+  "streamsSupported": "Up to {count4k}x 4K or {countHd}x 1080p streams",
+  "@streamsSupported": {
+    "placeholders": {
+      "count4k": {"type": "int"},
+      "countHd": {"type": "int"}
+    }
+  },
+  "ratingExcellent": "Excellent",
+  "ratingGood": "Good",
+  "ratingFair": "Fair",
+  "ratingPoor": "Poor",
+  "doctorTitle": "Smart Network Doctor",
+  "shareReportBtn": "Share ISP Support Report",
+  "stabilityMonitorTitle": "60s Line Stability & Micro-Drops Monitor",
+  "startMonitor": "Start 60s Monitor",
+  "stopMonitor": "Stop Monitor",
+  "dnsBenchmarkTitle": "DNS Speed Benchmark",
+  "runDnsBenchmark": "Benchmark DNS",
+  "gamePingTitle": "Gaming & Cloud Server Latency",
+  "runGamePing": "Test Servers",
+  "wifiAnalyzerTitle": "Live Wi-Fi Telemetry",
+  "grantWifiPermission": "Grant Wi-Fi / Location Permission",
+  "lanScannerTitle": "Router & Connected Devices",
+  "scanLanBtn": "Scan Connected Devices",
+  "scanningLan": "Scanning subnet...",
+  "analyticsTitle": "History & Insights",
+  "timeOfDayTitle": "Time-of-Day Performance",
+  "ispComparisonTitle": "ISP & Network Comparison",
+  "morningBucket": "Morning (6AM–12PM)",
+  "afternoonBucket": "Afternoon (12PM–6PM)",
+  "peakBucket": "Peak Evening (6PM–12AM)",
+  "nightBucket": "Late Night (12AM–6AM)",
+  "historyListTitle": "Test History",
+  "noHistoryYet": "No speed tests recorded yet. Run your first test to unlock analytics.",
+  "schedulerTitle": "Automatic Test Scheduler",
+  "enableSchedule": "Enable Scheduled Tests",
+  "intervalLabel": "Test Interval",
+  "wifiOnlyLabel": "Wi-Fi Only (Protect Cellular Quota)",
+  "ecoOnlyLabel": "Use Eco Mode for Scheduled Runs",
+  "quietHoursLabel": "Quiet Hours (1 AM – 7 AM)",
+  "runScheduledNow": "Run Scheduled Check Now",
+  "settingsTitle": "App Settings",
+  "languageLabel": "Language",
+  "themeLabel": "Theme",
+  "ecoCapSetting": "Eco Mode Data Limit",
+  "serverNodeLabel": "Speed Test Server",
+  "customServerUrlLabel": "Custom Speed Server URL",
+  "cloudSyncLabel": "Cloud Community ISP Sync",
+  "cloudBackendUrlLabel": "Cloud Backend URL",
+  "clearHistoryBtn": "Clear All History",
+  "appUpdateCardTitle": "Online App Update",
+  "currentVersionLabel": "Current Version: {version}",
+  "@currentVersionLabel": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "updateIdleHint": "Auto-checks every 12h via GitHub Releases",
+  "updateChecking": "Checking for a new update...",
+  "updateUpToDate": "You are on the latest version",
+  "updateAvailable": "Version {version} is available now!",
+  "@updateAvailable": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "updateReady": "Version {version} verified — ready to install",
+  "@updateReady": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "checkUpdatesBtn": "Check for Updates",
+  "checkingBtn": "Checking...",
+  "updateNowBtn": "Update Now ({version})",
+  "@updateNowBtn": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "installNowBtn": "Install Now ({version})",
+  "@installNowBtn": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "cancelUpdateBtn": "Cancel Update Download",
+  "updateAutoFooter": "Automatic update notifications enabled every 12 hours"
+}
