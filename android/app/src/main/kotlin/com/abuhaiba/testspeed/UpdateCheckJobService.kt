@@ -44,18 +44,21 @@ class UpdateCheckJobService : JobService() {
         private const val CHANNEL_ID = "abuhaiba_testspeed_updates"
 
         fun schedule(context: Context) {
-            val scheduler =
-                context.getSystemService(Context.JOB_SCHEDULER_SERVICE) as? JobScheduler ?: return
-            if (scheduler.allPendingJobs.any { it.id == JOB_ID }) return
-            val info = JobInfo.Builder(
-                JOB_ID,
-                ComponentName(context, UpdateCheckJobService::class.java)
-            )
-                .setRequiredNetworkType(JobInfo.NETWORK_TYPE_ANY)
-                .setPeriodic(INTERVAL_MS)
-                .setPersisted(true)
-                .build()
-            runCatching { scheduler.schedule(info) }
+            runCatching {
+                val scheduler =
+                    context.getSystemService(Context.JOB_SCHEDULER_SERVICE) as? JobScheduler
+                        ?: return
+                if (scheduler.allPendingJobs.any { it.id == JOB_ID }) return
+                val info = JobInfo.Builder(
+                    JOB_ID,
+                    ComponentName(context, UpdateCheckJobService::class.java)
+                )
+                    .setRequiredNetworkType(JobInfo.NETWORK_TYPE_ANY)
+                    .setPeriodic(INTERVAL_MS)
+                    .setPersisted(true)
+                    .build()
+                scheduler.schedule(info)
+            }
         }
 
         private fun showUpdateAvailableNotification(context: Context, info: AppUpdateInfo) {

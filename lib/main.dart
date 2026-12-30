@@ -31,7 +31,9 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   final schedulerService = BackgroundSchedulerService();
-  await schedulerService.initialize();
+  try {
+    await schedulerService.initialize();
+  } catch (_) {}
 
   final databaseService = DatabaseService();
   final historyRepository = HistoryRepository(databaseService: databaseService);

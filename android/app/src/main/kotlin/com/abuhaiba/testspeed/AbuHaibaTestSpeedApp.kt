@@ -13,14 +13,16 @@ class AbuHaibaTestSpeedApp : FlutterApplication() {
 
     override fun onCreate() {
         super.onCreate()
-        if (FirebaseOptions.fromResource(this) != null) {
-            if (FirebaseApp.getApps(this).isEmpty()) {
-                FirebaseApp.initializeApp(this)
+        runCatching {
+            if (FirebaseOptions.fromResource(this) != null) {
+                if (FirebaseApp.getApps(this).isEmpty()) {
+                    FirebaseApp.initializeApp(this)
+                }
+                analytics = FirebaseAnalytics.getInstance(this)
+                FirebaseCrashlytics.getInstance().isCrashlyticsCollectionEnabled = true
             }
-            analytics = FirebaseAnalytics.getInstance(this)
-            FirebaseCrashlytics.getInstance().isCrashlyticsCollectionEnabled = true
         }
-        UpdateCheckJobService.schedule(this)
+        runCatching { UpdateCheckJobService.schedule(this) }
     }
 
     fun logEvent(name: String, params: Map<String, Any?>?) {
